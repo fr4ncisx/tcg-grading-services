@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <g transform="translate(2, 6) scale(0.043) translate(-186, -188)">
+    <polygon points="512,188 636,437 606,473 512,285 418,473 388,437" fill="#E9B31C" />
+    <polygon points="351,277 402,350 386,385 361,351 344,384 316,358" fill="#E9B31C" />
+    <polygon points="673,277 708,358 680,384 663,351 638,385 622,350" fill="#E9B31C" />
+    <path fill="#E9B31C" fill-rule="evenodd" d="M 186 258 L 270 609 L 436 609 L 512 470 L 588 609 L 754 609 L 838 258 L 639 468 L 583 377 L 549 452 L 512 377 L 475 452 L 441 377 L 385 468 Z M 278 408 L 386 565 L 306 565 Z M 746 408 L 638 565 L 718 565 Z" />
+  </g>
+</svg>
