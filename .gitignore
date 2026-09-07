@@ -1,0 +1,47 @@
+# dependencies & package managers
+node_modules/
+.pnpm-store/
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# next.js & build output
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# mock database & runtime local files
+.royal-mock/
+.zgs-mock/
+*.tmp
+
+# documentation (local only)
+docs/
+
+# testing, coverage & visual artifacts
+coverage/
+artifacts/
+test-results/
+playwright-report/
+blob-report/
+.scannerwork/
+
+# logs
+*.log
+
+# environment variables
+.env
+.env.local
+.env*.local
+
+# IDE & system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# internal scripts
+scripts/
