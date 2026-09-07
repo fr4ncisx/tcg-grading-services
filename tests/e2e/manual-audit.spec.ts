@@ -167,7 +167,7 @@ test.describe("Ciclo de Vida y Casos Operativos Críticos", () => {
 
       const testImagePath = path.join(
         __dirname,
-        "../../public/cards/charizard-ex-front.png",
+        "../../public/cards/charizard-ex-front.webp",
       );
 
       const frontInput = page

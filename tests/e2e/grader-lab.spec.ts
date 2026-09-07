@@ -5,7 +5,7 @@ import path from "path";
 test.describe.serial("Laboratorio de Evaluación (Grader Lab)", () => {
   const testImagePath = path.join(
     __dirname,
-    "../../public/cards/charizard-ex-front.png",
+    "../../public/cards/charizard-ex-front.webp",
   );
 
   test.beforeEach(async ({ page }) => {

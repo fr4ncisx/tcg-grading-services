@@ -136,7 +136,7 @@ export default async function PublicReportPage({ params }: Props) {
   );
 
   const gameLabel = game?.name.replace("Fútbol - Panini", "Fútbol — Panini");
-  const fallbackImage = card?.image || "/cards/fallback.png";
+  const fallbackImage = card?.image || "/cards/fallback.webp";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -455,8 +455,8 @@ export default async function PublicReportPage({ params }: Props) {
         cardRarity={card?.rarity ?? "Rare"}
         gameLabel={gameLabel ?? "Coleccionables"}
         setName={set?.name ?? "Edición Oficial"}
-        frontImage={report.frontImage || card?.image || "/cards/fallback.png"}
-        backImage={report.backImage || "/cards/pokemon-card-back.jpg"}
+        frontImage={report.frontImage || card?.image || "/cards/fallback.webp"}
+        backImage={report.backImage || "/cards/pokemon-card-back.webp"}
         crownLabelTitle={crownDetails.title}
         crownBadgeBg={crownDetails.badgeBg}
         crownBadgeBorder={crownDetails.badgeBorder}

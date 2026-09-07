@@ -66,7 +66,7 @@ export const cards: Card[] = [
     name: "Charizard ex",
     number: "125/197",
     rarity: "Double Rare",
-    image: "/cards/charizard-ex-front.png",
+    image: "/cards/charizard-ex-front.webp",
   },
   {
     id: 2,
@@ -75,7 +75,7 @@ export const cards: Card[] = [
     number: "085",
     rarity: "Promo",
     variant: "Van Gogh Museum",
-    image: "/images/pikachu-van-gogh-official.jpg",
+    image: "/images/pikachu-van-gogh-official.webp",
   },
   {
     id: 3,
@@ -83,7 +83,7 @@ export const cards: Card[] = [
     name: "Umbreon VMAX",
     number: "215/203",
     rarity: "Secret Rare",
-    image: "/cards/umbreon-vmax-front.png",
+    image: "/cards/umbreon-vmax-front.webp",
   },
   {
     id: 4,
@@ -91,7 +91,7 @@ export const cards: Card[] = [
     name: "Rayquaza VMAX",
     number: "218/203",
     rarity: "Secret Rare",
-    image: "/cards/rayquaza-vmax-front.png",
+    image: "/cards/rayquaza-vmax-front.webp",
   },
   {
     id: 5,
@@ -99,7 +99,7 @@ export const cards: Card[] = [
     name: "Miraidon ex",
     number: "025/165",
     rarity: "Double Rare",
-    image: "/cards/charizard-ex-front.png",
+    image: "/cards/charizard-ex-front.webp",
   },
   {
     id: 6,
@@ -107,7 +107,7 @@ export const cards: Card[] = [
     name: "Cynthia",
     number: "184/197",
     rarity: "Illustration Rare",
-    image: "/cards/umbreon-vmax-front.png",
+    image: "/cards/umbreon-vmax-front.webp",
   },
   {
     id: 7,
@@ -115,7 +115,7 @@ export const cards: Card[] = [
     name: "Blue-Eyes White Dragon",
     number: "LEDE-EN001",
     rarity: "Quarter Century Secret",
-    image: "/images/pikachu-van-gogh-official.jpg",
+    image: "/images/pikachu-van-gogh-official.webp",
   },
   {
     id: 12,
@@ -123,7 +123,7 @@ export const cards: Card[] = [
     name: "Monkey D. Luffy",
     number: "OP01-001",
     rarity: "Leader",
-    image: "/images/pikachu-van-gogh-official.jpg",
+    image: "/images/pikachu-van-gogh-official.webp",
   },
   ...Array.from({ length: 45 }, (_, i) => ({
     id: 13 + i,
@@ -131,7 +131,7 @@ export const cards: Card[] = [
     name: `Pokémon Común ${i + 1}`,
     number: String(i + 10).padStart(3, "0") + "/165",
     rarity: i % 3 === 0 ? "Common" : "Uncommon",
-    image: "/cards/pikachu-front.png",
+    image: "/cards/pikachu-front.webp",
   })),
   {
     id: 58,
@@ -139,7 +139,7 @@ export const cards: Card[] = [
     name: "Lionel Messi — Argentina",
     number: "ARG-10",
     rarity: "Holo Panini",
-    image: "/cards/charizard-ex-front.png",
+    image: "/cards/charizard-ex-front.webp",
   },
   {
     id: 75,
@@ -147,7 +147,7 @@ export const cards: Card[] = [
     name: "Lionel Messi",
     number: "ARG20",
     rarity: "Cromo base",
-    image: "/cards/pikachu-front.png",
+    image: "/cards/pikachu-front.webp",
   },
   {
     id: 76,
@@ -155,7 +155,7 @@ export const cards: Card[] = [
     name: "Ángel Di María ARG20",
     number: "ARG20-DMA",
     rarity: "Holo",
-    image: "/cards/mewtwo-ex-front.png",
+    image: "/cards/mewtwo-ex-front.webp",
   },
 ];
 

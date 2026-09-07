@@ -13,7 +13,7 @@ export function HeroSlabShowcase() {
         gradeLetter="R★"
         gradeName="Royal Pristine"
         serialNumber="84920194"
-        imageSrc="/images/mewtwo-ex-card.jpg"
+        imageSrc="/images/mewtwo-ex-card.webp"
         subgrades={{
           centering: 10,
           corners: 10,

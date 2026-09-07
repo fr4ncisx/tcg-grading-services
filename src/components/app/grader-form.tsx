@@ -586,7 +586,7 @@ export function GraderForm({ request, items }: GraderFormProps) {
                   gradeLetter={gradeLevel.letter}
                   gradeName={gradeLevel.name}
                   serialNumber="XXXXXXXX"
-                  imageSrc={frontImage || "/placeholder.jpg"}
+                  imageSrc={frontImage || "/placeholder.webp"}
                   theme={crownDetails.labelType as CrownLabelType}
                   subgrades={{
                     centering: subgrades.centering || "-",
