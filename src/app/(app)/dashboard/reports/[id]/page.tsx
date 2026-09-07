@@ -350,7 +350,9 @@ export default async function ReportDetailPage({
           cardRarity={card?.rarity ?? "Rare"}
           gameLabel="Coleccionables"
           setName={set?.name ?? "Edición Oficial"}
-          frontImage={report.frontImage || card?.image || "/cards/fallback.webp"}
+          frontImage={
+            report.frontImage || card?.image || "/cards/fallback.webp"
+          }
           backImage={report.backImage || "/cards/pokemon-card-back.webp"}
           crownLabelTitle={crownDetails.title}
           crownBadgeBg={crownDetails.badgeBg}
